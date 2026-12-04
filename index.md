@@ -53,9 +53,9 @@ mentioned above, no data is shared with anyone, and it is never sold or used for
 ## Retention and deletion
 
 Profiles and match data are kept while the online service runs, so that your match history keeps working.
-Profiles are stored on your device. Removing a profile in the app, or uninstalling it, removes it from your device but not from the server.
+Your profiles are also stored on your device. Uninstalling the app, or clearing its data, removes them from your device but not from the server.
 
-To have your server data deleted, email **avivvro@gmail.com** with your profile name. I will delete your profile and
+To have your server data deleted, email **avivvro@gmail.com** with your profile name (step-by-step instructions: [Delete your profile](https://springbot.github.io/space-posses-privacy/delete/)). I will delete your profile and
 the data linked to it within 30 days. In matches with other players, your moves may be kept in anonymised form so that
 their match history still works.
 

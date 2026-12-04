@@ -14,8 +14,8 @@ stored on the game server together with your matches.
    names of the players in your recent matches. This helps find the right profile, because names are not unique.
 3. You will get a confirmation reply once deletion is done, **within 30 days**.
 
-To remove a profile from your phone only, open **Online → profile → remove** in the app, or uninstall the app.
-This removes it from your device but not from the server, so email the request as well.
+Uninstalling the app, or clearing its data, removes your profiles from your phone only, not from the server, so email
+the request as well.
 
 ## What is deleted
 
